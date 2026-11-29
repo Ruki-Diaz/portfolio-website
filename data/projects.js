@@ -287,6 +287,47 @@ export const projects = [
     },
   },
   {
+    slug: "procedural-garage",
+    indexable: true,
+    title: "Procedural Garage: F1 W11 & Audi RS6 Built Entirely in Code",
+    shortTitle: "Procedural Garage",
+    description: "An F1 W11 and an Audi RS6 Avant built part by part in Three.js, with no model files or image textures. Inspect them in CAD, X-Ray and exploded views, then drive them on a GP circuit, snow, gravel and mountain roads. $0, one HTML file.",
+    stats: [
+      "0 model files",
+      "2 cars · 8 assemblies each",
+      "3 view modes + exploded view",
+      "4 drivable environments",
+      "$0, no backend",
+    ],
+    tech: ["JavaScript", "Three.js", "WebGL", "GLSL Shaders", "Vehicle Physics", "Procedural Generation"],
+    images: [],
+    demo: "https://procedural-garage.netlify.app/",
+    github: "https://github.com/Ruki-Diaz/procedural-garage",
+    page: {
+      h1: "An F1 car and an Audi RS6, built entirely in code",
+      seoTitle: "Procedural Garage: F1 W11 & Audi RS6 in Three.js",
+      seoDescription: "An F1 W11 and Audi RS6 built entirely in Three.js code, with no model files: CAD, X-Ray and exploded views, plus drive mode. By Rukshan Dias, Melbourne.",
+      eyebrow: "Nov 29, 2026 · Rukshan Dias",
+      datePublished: "2026-11-29",
+      schemaType: "SoftwareSourceCode",
+      problem: [
+        "A browser garage for two real cars, the Mercedes-AMG F1 W11 EQ Performance (2020, #44) and the Audi RS6 Avant (C8), where every part is built in code: no model files and no image textures, only canvas-drawn ones.",
+      ],
+      data: [
+        "Each car's Build Spec lists its dimensions in metres and feet with colour swatches, marks which parts are visible on the real car and which internal parts are guessed, and adds ASCII sketches.",
+      ],
+      method: [
+        "Modelled both cars in a single HTML file with Three.js r128 from a CDN, grouped into 8 labelled assemblies: Cab, Body, Engine, Battery, Frame, Axles, Suspension and Wheels.",
+        "Added Showcase, CAD Wireframe (with dimension lines) and X-Ray (colour-coded systems) views, plus an animated Exploded View that splits each car into its assemblies.",
+        "Wrote the drive physics: speed-sensitive steering, grip per surface, 4-corner spring-damper suspension, a chase cam and particles for tyre smoke, sparks, snow and dust.",
+      ],
+      results: [
+        "Both cars are drivable: the F1 on a GP circuit with kerbs, gravel traps, a minimap and a lap timer, and the RS6 across Snowy Alps, a Gravel & Dirt Trail and a Mountain Road.",
+        "Runs on mobile with touch controls, as one static HTML file with no backend.",
+      ],
+    },
+  },
+  {
     slug: "snake-nn",
     indexable: true,
     showCardImage: true,

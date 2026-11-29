@@ -298,7 +298,13 @@ export default function MoreProjectFolders({ projects }) {
         {folders.map((folder, i) => {
           const file = active?.folderId === folder.id ? folder.files[active.index] : null;
           return (
-            <div key={folder.id} className="flex min-w-0 flex-col items-center">
+            <div
+              key={folder.id}
+              className={`flex min-w-0 flex-col items-center${
+                // An odd last folder sits centred under the pair instead of alone on the left.
+                folders.length % 2 === 1 && i === folders.length - 1 ? " md:col-span-2 md:mx-auto md:w-[calc(50%-1rem)]" : ""
+              }`}
+            >
               <FolderFrame frameRef={(el) => (frames.current[folder.id] = el)}>
                 {(width) => (
                   <GlassFolder
