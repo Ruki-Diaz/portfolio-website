@@ -7,15 +7,16 @@ import { Briefcase, GraduationCap } from "lucide-react";
 const workData = [
   {
     title: "Consultant – AI Solutions & Software Development",
-    organization: "BC Outrageous",
-    engagement: ["Contract (subcontract)", "Remote"],
+    organization: "Private Client (NDA)",
+    engagement: ["Contract", "Remote"],
     date: "Nov 2026 – Present",
     description: [
-      "Provide AI solutions and software development consulting alongside the engineering team.",
-      "Review code quality, architecture, security and performance, and report findings with recommendations.",
-      "Advise on practical AI adoption across the development workflow.",
+      "Advise engineering leadership on software architecture, code quality, technical discovery and practical AI adoption.",
+      "Run security checks, dependency and access-control audits, and automated CI/CD quality and secret-scanning gates.",
+      "Design AI-assisted development and review workflows, technical assessments and maintainable delivery pipelines.",
+      "Build and review full-stack web applications and internal tooling with strict data-isolation, testing and accessibility standards.",
     ],
-    tech: ["Code Review", "Software Architecture", "Artificial Intelligence", "Git", "Application Security"],
+    tech: ["Next.js", "TypeScript", "Supabase", "PostgreSQL", "Cloudflare Workers", "Claude Code", "CI/CD", "Code Review", "Application Security"],
   },
   {
     title: "Data Science Team Lead",

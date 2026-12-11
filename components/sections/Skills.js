@@ -1,7 +1,7 @@
 "use client";
 
 import { motion } from "framer-motion";
-import { BrainCircuit, Code2, Server, ShieldCheck, Sparkles, Wrench } from "lucide-react";
+import { BrainCircuit, Code2, Server, ShieldCheck, Sparkles, Workflow, Wrench } from "lucide-react";
 
 const skillsData = [
   {
@@ -17,24 +17,71 @@ const skillsData = [
   {
     category: "Web & Backend",
     icon: Server,
-    skills: ["Next.js", "React", "Flask", "FastAPI", "PostgreSQL"],
+    skills: [
+      "Next.js",
+      "React",
+      "Flask",
+      "FastAPI",
+      "PostgreSQL",
+      "Supabase",
+      "Cloudflare Workers",
+      "Cloudflare D1",
+      "Zod",
+    ],
   },
   {
-    category: "Tools",
+    category: "Tools & Testing",
     icon: Wrench,
-    skills: ["Git", "GitHub Actions", "Power BI", "Tableau", "Excel"],
+    skills: [
+      "Git",
+      "GitHub Actions",
+      "CI/CD",
+      "Automated Testing",
+      "Lighthouse",
+      "Power BI",
+      "Tableau",
+      "Excel",
+    ],
   },
   {
     category: "AI-Assisted Development",
     icon: Sparkles,
-    skills: ["Claude", "Claude Code", "Antigravity", "Codex", "Framer"],
-    // Spans the remaining two columns so the grid stays balanced.
-    span: "sm:col-span-2",
+    skills: [
+      "Claude",
+      "Claude Code",
+      "Antigravity",
+      "Codex",
+      "Framer",
+      "AI Workflow Automation",
+      "AI-Assisted Code Review",
+    ],
   },
   {
-    category: "Engineering Practice",
+    category: "Security & Quality Checks",
     icon: ShieldCheck,
-    skills: ["Code Review", "Software Architecture", "Application Security"],
+    skills: [
+      "Application Security Audits",
+      "Row-Level Security (RLS)",
+      "Auth & Access Control",
+      "Secret Scanning",
+      "Dependency & License Checks",
+      "WCAG 2.1 AA Accessibility",
+    ],
+  },
+  {
+    category: "Automations & Consulting",
+    icon: Workflow,
+    summary:
+      "I consult with teams under NDA on technical discovery, architecture and security reviews, AI-assisted workflow automations, and CI/CD quality gates.",
+    skills: [
+      "Workflow Automation",
+      "Code Review",
+      "Software Architecture",
+      "Technical Consulting",
+      "CI/CD Quality Gates",
+      "Technical Discovery",
+      "Performance & Reliability Audits",
+    ],
     // Closes the grid with a full-width row at every breakpoint.
     span: "sm:col-span-2 lg:col-span-3",
   },
@@ -81,7 +128,7 @@ export default function Skills() {
           viewport={{ once: true, margin: "-100px" }}
           className="grid sm:grid-cols-2 lg:grid-cols-3 gap-6"
         >
-          {skillsData.map(({ category, icon: Icon, skills, span }) => (
+          {skillsData.map(({ category, icon: Icon, summary, skills, span }) => (
             <motion.div
               key={category}
               variants={itemVariants}
@@ -93,8 +140,11 @@ export default function Skills() {
                 <span className="flex items-center justify-center w-10 h-10 shrink-0 rounded-xl bg-neutral-950 border border-neutral-800 group-hover:border-blue-500/40 group-hover:shadow-[0_0_18px_rgba(96,165,250,0.3)] transition-all duration-300">
                   <Icon aria-hidden="true" size={18} className="text-accent" />
                 </span>
-                <h3 className="text-white font-semibold text-lg whitespace-nowrap">{category}</h3>
+                <h3 className="text-white font-semibold text-lg leading-snug">{category}</h3>
               </div>
+              {summary && (
+                <p className="text-sm leading-relaxed text-neutral-300 -mt-1">{summary}</p>
+              )}
               <ul className="flex flex-wrap gap-2">
                 {skills.map((skill) => (
                   <li
